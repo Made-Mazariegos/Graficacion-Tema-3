@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="447.0" maxWidth="761.0" minHeight="400.0" minWidth="600.0" prefHeight="447.0" prefWidth="761.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.madesystems.graficacion3d.controller.MainController">
+
+    <children>
+        <Button layoutX="127.0" layoutY="178.0" mnemonicParsing="false" onAction="#abrirRepresentacionYVisualizacionDeObjetos" prefHeight="34.0" prefWidth="226.0" text="Representación y Visualización de Objetos" textFill="#0a2c6b">
+            <font><Font name="Arial Rounded MT Bold" size="18.0" /></font>
+        </Button>
+        <Button layoutX="277.0" layoutY="303.0" mnemonicParsing="false" onAction="#abrirTraslacion" text="Traslación" textFill="#dd1818">
+            <font><Font name="Arial Rounded MT Bold" size="14.0" /></font>
+        </Button>
+        <Button layoutX="132.0" layoutY="303.0" mnemonicParsing="false" onAction="#abrirEscalamiento" text="Escalamiento" textFill="#e10804">
+            <font><Font name="Arial Rounded MT Bold" size="14.0" /></font>
+        </Button>
+        <Button layoutX="390.0" layoutY="303.0" mnemonicParsing="false" onAction="#abrirRotacion" text="Rotación" textFill="#da1717">
+            <font><Font name="Arial Rounded MT Bold" size="14.0" /></font>
+        </Button>
+        <Button layoutX="372.0" layoutY="178.0" mnemonicParsing="false" onAction="#abrirFormasGeometricasTridimensionales" prefHeight="34.0" prefWidth="245.0" text="Formas Geométricas Tridimensionales" textFill="#0a208d">
+            <font><Font name="Arial Rounded MT Bold" size="18.0" /></font>
+        </Button>
+        <Button layoutX="502.0" layoutY="303.0" mnemonicParsing="false" onAction="#abrirSesgado" text="Sesgado" textFill="#bc1010">
+            <font><Font name="Arial Rounded MT Bold" size="14.0" /></font>
+        </Button>
+      <Button layoutX="223.0" layoutY="235.0" mnemonicParsing="false" prefHeight="34.0" prefWidth="277.0" text="Transformacionestridimensionales. " textFill="#0c1183">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="243.0" layoutY="58.0" mnemonicParsing="false" text="GRAFICACIO 3D">
+         <font>
+            <Font name="Agency FB" size="36.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>
